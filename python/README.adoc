@@ -1,0 +1,7 @@
+= DocAsTest Python
+
+.Run test
+----
+pytest
+----
+

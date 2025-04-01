@@ -1,0 +1,4 @@
+= Dojo
+:toc: left
+include::tests.test_dojo.TestDemo.approved.adoc[leveloffset=+1]
+include::tests.test_dojo.TestDemo.test_project_info.approved.adoc[leveloffset=+2]
