@@ -1,0 +1,3 @@
+= Demo for DocAsTest
+:toc: left
+include::project_info.approved.adoc[leveloffset=+1]

@@ -1,0 +1,7 @@
+= DocAsTest JS
+
+.Run test
+----
+npm test
+----
+
