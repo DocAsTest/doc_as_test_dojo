@@ -1,0 +1,26 @@
+= Table with character
+
+:b: pass:quotes[[.blue-with-char]#&#x25A0;#]
+:w: pass:quotes[[.white-with-char]#&#x25A0;#]
+:g: pass:quotes[[.gray-with-char]#&#x25A0;#]
+:k: pass:quotes[[.black-with-char]#&#x25A0;#]
+
+.Formatted table
+[.table-with-char]
+--
+{g} {w} {w} {b} {b} {w} {g} +
+{g} {w} {w} {b} {b} {w} {g} +
+{g} {w} {w} {w} {w} {w} {g} +
+{g} {w} {w} {w} {w} {w} {g} +
+{g} {w} {w} {w} {w} {w} {g} +
+{g} {w} {w} {w} {w} {w} {g} +
+{g} {w} {w} {w} {w} {w} {g} +
+{g} {w} {w} {w} {w} {w} {g} +
+{g} {g} {g} {g} {g} {g} {g} +
+--
+
+++++
+<style>
+include::style.css[]
+</style>
+++++

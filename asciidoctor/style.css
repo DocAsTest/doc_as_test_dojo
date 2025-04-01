@@ -1,0 +1,20 @@
+.table-with-char {
+    font-family: monospace, monospace;
+}
+.table-with-char span.white-with-char {
+    color:white;
+}
+.table-with-char span.black-with-char {
+    color:black;
+}
+.table-with-char span.gray-with-char {
+    color:gray;
+}
+.table-with-char span.blue-with-char {
+    color:blue;
+}
+.table-with-char p {
+  line-height: 14px;
+  font-size: 20px;
+  letter-spacing: -5px;
+}
