@@ -10,13 +10,13 @@ pub struct DocAsTest {
 }
 
 /// Folder where the documentation is stored.
-const DOC_PATH: &str = "./docs";
+const DOC_PATH: &str = "../docs";
 
 impl DocAsTest {
     /// Creation of a DocAsTest given a filename (without extension).
-    pub fn new<T: Into<String>>(filename: T) -> DocAsTest {
+    pub fn new<T: Into<String>, F: Into<String>>(title: T, filename: F) -> DocAsTest {
         let filename = filename.into();
-        let title = filename.to_string();
+        let title = title.into();
         let file = filename.replace(' ', "_").to_lowercase();
         DocAsTest {
             filename: file,
@@ -105,15 +105,15 @@ impl DocAsTest {
     }
 }
 
-/// Return a String that represents the type of a variable.
-pub fn get_type_of<T>(_: &T) -> String {
-    std::any::type_name::<T>().to_string()
-}
-
-/// Format the content of a directory to be displayed in a doc test.
-pub fn format_path_content(path: PathBuf) -> String {
-    _format_path_content(path, "*", "")
-}
+///// Return a String that represents the type of a variable.
+//pub fn get_type_of<T>(_: &T) -> String {
+//    std::any::type_name::<T>().to_string()
+//}
+//
+///// Format the content of a directory to be displayed in a doc test.
+//pub fn format_path_content(path: PathBuf) -> String {
+//    _format_path_content(path, "*", "")
+//}
 
 fn _format_path_content<T: Into<String>>(path: PathBuf, separator: &str, prefix: T) -> String {
     let mut lines = Vec::new();
@@ -136,10 +136,10 @@ fn _format_path_content<T: Into<String>>(path: PathBuf, separator: &str, prefix:
     lines.join("\n")
 }
 
-/// Write a doc with the given content.
-#[deprecated(note = "Please use the `DocAsTest` struct to create a DocAsTest test.")]
-pub fn write_doc(filename: &str, docs: Vec<String>) {
-    if let Err(err) = fs::write(format!("{}/{}", DOC_PATH, filename), docs.join("\n")) {
-        panic!("Failed to write current file contents: {}", err);
-    }
-}
+// /// Write a doc with the given content.
+// #[deprecated(note = "Please use the `DocAsTest` struct to create a DocAsTest test.")]
+// pub fn write_doc(filename: &str, docs: Vec<String>) {
+//     if let Err(err) = fs::write(format!("{}/{}", DOC_PATH, filename), docs.join("\n")) {
+//         panic!("Failed to write current file contents: {}", err);
+//     }
+// }

@@ -1,8 +1,9 @@
-[package]
-name = "dojo_doc_as_test"
-version = "0.1.0"
-edition = "2021"
+[workspace]
 
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+resolver = "2"
 
-[dependencies]
+members = [
+    "demo",
+    "doc_as_test_derive"
+]
+
