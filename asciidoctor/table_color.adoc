@@ -5,6 +5,8 @@
 :g: pass:quotes[[.gray-with-char]#&#x25A0;#]
 :k: pass:quotes[[.black-with-char]#&#x25A0;#]
 
+
+
 .Formatted table
 [.table-with-char]
 --
