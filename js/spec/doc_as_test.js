@@ -19,7 +19,6 @@ function verify(title, text) {
         fail(`No approved file: ${approved_filename}`);
         return;
     }
-        console.log("xxx");
     var approved;
     try {
         approved = fs.readFileSync(approved_filename, 'utf8');
@@ -45,10 +44,10 @@ function doc_describe(name, describe_function) {
             var content = [`= ${name}`, ":toc: left"];
             describe_content.forEach(line => content.push(line));
 
-            content.push(page.map(item => {
+            page.map(item => {
                 var filename = name_to_filename(item);
                 return `include::${filename}.approved.adoc[leveloffset=+1]`;
-            }));
+            }).forEach(line => content.push(line));
             verify(name, content.join('\n')); 
         });
 
