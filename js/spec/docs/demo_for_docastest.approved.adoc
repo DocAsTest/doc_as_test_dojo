@@ -1,3 +1,5 @@
 = Demo for DocAsTest
 :toc: left
 include::project_info.approved.adoc[leveloffset=+1]
+include::afficher_le_board_du_tetris.approved.adoc[leveloffset=+1]
+include::afficher_une_pièce_dans_le_board.approved.adoc[leveloffset=+1]
