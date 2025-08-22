@@ -1,0 +1,13 @@
+{
+    "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.14.0/.schema/devbox.schema.json",
+    "packages": [
+        "php@8.4.11",
+        "php83Packages.composer@2.8.5",
+        "phpunit@12.3.0"
+    ],
+    "shell": {
+      "init_hook": [
+      ]
+    }
+  }
+  

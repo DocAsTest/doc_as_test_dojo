@@ -1,0 +1,7 @@
+= DocAsTest Php
+
+.Run test
+----
+phpunit --bootstrap src/Demo.php tests/DemoTest.php 
+----
+
