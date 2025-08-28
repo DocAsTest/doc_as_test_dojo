@@ -1,0 +1,26 @@
+
+= Component *Demo*
+
+[%collapsible, title="props"]
+====
+----
+{
+  "language": "React",
+  "logo_image": "logo_react.svg"
+}
+----
+====
+_Rendering_
+++++
+<style>
+include::../src/Demo.css[]
+</style>
+<div><div class="language-box"><img class="language-image" alt="Logo React" src="logo_react.svg"><span>React</span></div></div>
+++++
+
+.Html
+----
+<div><div class="language-box"><img class="language-image" alt="Logo React" src="logo_react.svg"><span>React</span></div></div>
+----
+
+  
