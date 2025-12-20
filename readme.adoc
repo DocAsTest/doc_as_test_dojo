@@ -1,1 +1,3 @@
 = Doc as test dojo
+
+If you want to start a coding dojo on the doc as test approach, you will find in this repository some pre configured projects to get started quickly in the language of your choice.
